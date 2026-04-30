@@ -1,0 +1,21 @@
+# Benchmark run outputs (internal testing data)
+benchmark-results/
+benchmark-results-*/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Node / Python artifacts (if any tooling is added later)
+node_modules/
+__pycache__/
+*.pyc
+.env

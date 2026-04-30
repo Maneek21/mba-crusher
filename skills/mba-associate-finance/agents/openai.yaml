@@ -1,0 +1,7 @@
+interface:
+  display_name: "MBA Associate Finance"
+  short_description: "Analyze economics, forecasts, and financial tradeoffs"
+  default_prompt: "Use $mba-associate-finance to analyze this finance question and draft a manager-ready recommendation note."
+
+policy:
+  allow_implicit_invocation: true

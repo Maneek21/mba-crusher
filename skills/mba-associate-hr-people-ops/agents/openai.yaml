@@ -1,0 +1,7 @@
+interface:
+  display_name: "MBA Associate HR / People Ops"
+  short_description: "Structure hiring, onboarding, and attrition analysis"
+  default_prompt: "Use $mba-associate-hr-people-ops to structure this people decision and draft a manager-ready HR note."
+
+policy:
+  allow_implicit_invocation: true

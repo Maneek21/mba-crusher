@@ -1,0 +1,7 @@
+interface:
+  display_name: "MBA Associate Analytics"
+  short_description: "Interpret metrics and turn data into action"
+  default_prompt: "Use $mba-associate-analytics to interpret this data and draft a manager-ready analytics note."
+
+policy:
+  allow_implicit_invocation: true

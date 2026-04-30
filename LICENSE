@@ -1,0 +1,54 @@
+Deft Source Available License
+Version 1.0, April 2026
+
+Based on the Apache License, Version 2.0, with the following additional terms.
+
+
+ADDITIONAL TERMS
+
+Section 10 — Commercial Restriction
+
+"Commercial Bundling" means selling, reselling, sublicensing, or including
+this software (in whole or in part) as a component of a paid product,
+paid service, paid subscription, or paid offering where the software
+constitutes a material part of the value delivered.
+
+For-profit entities may NOT engage in Commercial Bundling of this software
+without prior explicit written permission from the Licensor (Deft).
+
+This restriction applies to the SKILL.md files, reference libraries,
+templates, examples, benchmark tasks, and all associated documentation
+included in this repository.
+
+For clarity, the following uses are permitted without additional permission:
+
+  (a) Using this software internally within your own organization.
+  (b) Using this software to generate outputs for your own business.
+  (c) Modifying this software for your own internal use.
+  (d) Using this software in a non-commercial, educational, or research
+      context.
+  (e) Referencing, citing, or discussing this software publicly.
+
+To request commercial bundling permission, contact: maneek.mohan21@gmail.com
+
+
+APACHE LICENSE, VERSION 2.0
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+The full text of the Apache License 2.0 is incorporated by reference.
+The Additional Terms above supplement but do not replace the Apache License.
+In the event of conflict, the Additional Terms control.
+
+
+Copyright 2026 Deft

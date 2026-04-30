@@ -1,0 +1,7 @@
+interface:
+  display_name: "MBA Associate Core Light"
+  short_description: "Triage business work into manager-ready drafts"
+  default_prompt: "Use $mba-associate-core-light to triage this business request and produce a manager-ready first draft."
+
+policy:
+  allow_implicit_invocation: true

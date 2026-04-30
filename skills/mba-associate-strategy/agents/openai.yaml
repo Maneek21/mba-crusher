@@ -1,0 +1,7 @@
+interface:
+  display_name: "MBA Associate Strategy"
+  short_description: "Frame strategic choices and draft decision memos"
+  default_prompt: "Use $mba-associate-strategy to compare these options and draft a strategy memo with risks and next steps."
+
+policy:
+  allow_implicit_invocation: true

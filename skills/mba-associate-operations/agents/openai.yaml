@@ -1,0 +1,7 @@
+interface:
+  display_name: "MBA Associate Operations"
+  short_description: "Diagnose processes and draft operational improvements"
+  default_prompt: "Use $mba-associate-operations to diagnose this workflow issue and draft a practical operations note."
+
+policy:
+  allow_implicit_invocation: true

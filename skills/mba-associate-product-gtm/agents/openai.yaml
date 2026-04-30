@@ -1,0 +1,7 @@
+interface:
+  display_name: "MBA Associate Product / GTM"
+  short_description: "Plan launches and compare product tradeoffs"
+  default_prompt: "Use $mba-associate-product-gtm to structure this product decision and draft a launch or prioritization note."
+
+policy:
+  allow_implicit_invocation: true

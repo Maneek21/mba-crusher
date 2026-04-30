@@ -1,0 +1,7 @@
+interface:
+  display_name: "MBA Associate Sales / BD"
+  short_description: "Review deals and structure commercial next steps"
+  default_prompt: "Use $mba-associate-sales-bd to review this commercial opportunity and draft a manager-ready sales note."
+
+policy:
+  allow_implicit_invocation: true

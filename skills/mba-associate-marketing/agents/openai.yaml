@@ -1,0 +1,7 @@
+interface:
+  display_name: "MBA Associate Marketing"
+  short_description: "Diagnose campaigns and draft practical GTM plans"
+  default_prompt: "Use $mba-associate-marketing to diagnose this marketing problem and produce a practical manager-ready output."
+
+policy:
+  allow_implicit_invocation: true
