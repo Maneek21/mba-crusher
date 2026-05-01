@@ -150,5 +150,3 @@ Deft Source Available License — based on Apache 2.0 with an additional commerc
 ## Contact
 
 Maneek Mohan — maneek.mohan21@gmail.com
-
-Built by [Deft](https://deft.com).
